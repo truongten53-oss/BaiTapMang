@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NhapMang</title>
+</head>
+<body>
+<h1> Bài Tập Về Mảng</h1>
+<input type="text" id="value">
+<button onclick="add()">Add</button>
+<button onclick="display()">Display</button>
+<p id = "result"></p>
+<script>
+    let arr = [];
+    function add() {
+        let value = document.getElementById("value").value;
+        arr.push(value);
+    }
+    function display() {
+        let text = "";
+        for (let i = 0; i < arr.length; i++) {
+            text += "Element" + i + " = " + arr[i] + "<br>";
+        }
+        document.getElementById("result").innerHTML = text;
+
+
+    }
+
+</script>
+
+</body>
+</html>
